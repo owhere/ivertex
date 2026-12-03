@@ -6,7 +6,7 @@ GCP Deployment Guide
 
 ## 1. Architecture & Security Overview
 
-To comply with University of University GCP Organization Policies (`run.allowedIngress`, `iam.allowedPolicyMemberDomains`, and `compute.requireSslPolicy`) while keeping monthly costs minimal (~£17–£18/month), follow a **Zero-Trust External Perimeter** pattern:
+To comply with University GCP Organization Policies (`run.allowedIngress`, `iam.allowedPolicyMemberDomains`, and `compute.requireSslPolicy`), follow a **Zero-Trust External Perimeter** pattern:
 
 ```text
 [Mobile PWA (iOS / Android)]
