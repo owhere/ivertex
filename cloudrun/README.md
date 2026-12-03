@@ -1,12 +1,16 @@
-# CloudrunApp
-GCP Deployment Guide
-**Architecture:** Cloud Run + Global External Application Load Balancer + Identity-Aware Proxy (IAP) + Microsoft Entra ID SSO
+# Cloud Run App Deployment Guide
+**Architecture:** 
+Cloud Run + 
+Global External Application Load Balancer + 
+Identity-Aware Proxy (IAP) + 
+Microsoft Entra ID SSO
 
 ---
 
 ## 1. Architecture & Security Overview
 
-To comply with University GCP Organization Policies (`run.allowedIngress`, `iam.allowedPolicyMemberDomains`, and `compute.requireSslPolicy`), follow a **Zero-Trust External Perimeter** pattern:
+University GCP Organization Policies in place: `run.allowedIngress`, `iam.allowedPolicyMemberDomains`, and `compute.requireSslPolicy`
+Follow a **Zero-Trust External Perimeter** pattern:
 
 ```text
 [Mobile PWA (iOS / Android)]
