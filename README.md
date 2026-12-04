@@ -151,3 +151,16 @@ rm ~/.config/gcloud/application_default_credentials.json
 
 Please follow [Google Introduction to the Agent Platform SDK for Python](https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/python-sdk/use-vertex-ai-python-sdk-ref) for SDK access.
 
+## 5. Google Cloud AI privacy and data protection frequently asked questions (FAQs)
+Source [Google Cloud Whitepaper September 2024](https://services.google.com/fh/files/misc/genai_privacy_google_cloud.pdf)
+
+1. What is Google Cloud's approach to privacy and data protection when developing generative AI services?
+2. Does Google Cloud use customer data to train models?
+3. Where is customer data processed when using Google Cloud generative AI services?
+4. What is Google Cloud's approach to ensuring a high level of data quality in the AI model lifecycle?
+5. How does Google Cloud help customers ensure they have a high level of data quality?
+6. How long is data retained and for what purpose?
+7. Will Google Cloud use any subcontractors or third parties to process personal information?
+8. How does Google Cloud address data minimization when building AI models or products?
+9. How does Google Cloud ensure security of generative AI services?
+10. Does Google Cloud support compliance with applicable regulatory requirements in all relevant jurisdictio 
